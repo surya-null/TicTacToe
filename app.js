@@ -1,6 +1,8 @@
 let boxes = document.querySelectorAll(".box");
-
 let resetbtn = document.querySelector("#reset-btn");
+let newbtn = document.querySelector("#new-btn");
+let messagebox = document.querySelector(".msg-box");
+let message = document.querySelector("#msg")
 let turnO = true;
 
 let win =[
@@ -13,3 +15,47 @@ let win =[
     [0,4,8],
     [2,4,6]
 ]
+
+boxes.forEach((box)=>{
+    box.addEventListener("click",()=>
+    {
+        
+        if (turnO)
+        {
+             box.innerHTML = "O";
+             turnO = false;
+        }  
+        else{
+            box.innerHTML ="X";
+            turnO = true;
+      
+        }
+        box.disabled = true; 
+        CheckWinner();
+    });
+    
+}
+);
+
+const CheckWinner = ()=>{
+
+    for( let pattern of win)
+    {
+        let pos1 = boxes[pattern[0]].innerText;
+        let pos2 = boxes[pattern[1]].innerText;
+        let pos3 = boxes[pattern[2]].innerText;
+
+        if(pos1 !="" && pos2 !="" && pos3!="")
+        {
+            if(pos1==pos2 && pos2 == pos3)
+            {
+                console.log("winner"+pos1);
+                ShowWinner(pos1);
+            }
+        }
+    }
+};
+const ShowWinner = (winner)=>
+{
+    
+}

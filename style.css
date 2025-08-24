@@ -39,3 +39,22 @@ body{
     background-color: #EEE0CB;
     border-radius: 1rem;
 }
+
+#new-btn{
+    
+    padding: 1rem;
+    font-size: 3rem;
+    background-color: #EEE0CB;
+    border-radius: 1rem;
+}
+#msg
+{
+    color: rgb(243, 243, 243);
+    font-size: 2rem;
+}
+.msg-box{
+    height: 20vmin;
+}
+.hide{
+    display: none;
+}
