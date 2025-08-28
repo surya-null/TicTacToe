@@ -57,5 +57,6 @@ const CheckWinner = ()=>{
 };
 const ShowWinner = (winner)=>
 {
-    
+    msg.innerText='Congratualtions winner is ${winner}';
+    msg-box.classList.remove("hide");
 }
